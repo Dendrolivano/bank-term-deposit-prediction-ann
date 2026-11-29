@@ -12,3 +12,7 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Course materials and personal reference files (not part of the submission)
+CSE475_Context/
+CSE475_Final_Project_Handout.pdf

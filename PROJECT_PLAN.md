@@ -92,7 +92,7 @@ They never split data, train models, or select models — our code does that.
 
 1. **Drop `duration`** from features. It is only known after the call ends (UCI documentation
    says it should be discarded for realistic prediction). Explain this in the notebook.
-2. **Fixed seed:** `SEED = 42`, used for every split and every model (`random_state=SEED`).
+2. **Fixed seed:** `SEED = 314`, used for every split and every model (`random_state=SEED`).
 3. **Stratified 60/20/20 split** (train / validation / test), created once and reused everywhere.
 4. **Fit preprocessing on training rows only**; only `.transform()` validation (and later test).
 5. **Test set is untouched until Section 10.** No `.predict` / `.score` / plots on `X_test`
@@ -126,7 +126,7 @@ Bad: `# fit model`
 
 | Name | Meaning |
 |---|---|
-| `SEED` | 42 |
+| `SEED` | 314 |
 | `df` | raw DataFrame |
 | `X`, `y` | features (without `deposit`, `duration`) and 0/1 target |
 | `X_train, X_val, X_test`, `y_train, y_val, y_test` | raw partitions |
@@ -182,7 +182,7 @@ Notebook sections follow the starter's numbering.
 
 ### Imports cell
 - [ ] Keep starter imports; add `train_test_split`, `ColumnTransformer`, `StandardScaler`,
-      `OneHotEncoder`, `LogisticRegression`, `MLPClassifier`, metric functions. Define `SEED = 42`.
+      `OneHotEncoder`, `LogisticRegression`, `MLPClassifier`, metric functions. Define `SEED = 314`.
 
 ### Section 1 — Kaggle dataset and prediction task
 Code:
