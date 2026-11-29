@@ -1,0 +1,14 @@
+# Environment and data (never commit)
+.venv/
+data/
+kaggle.json
+access_token
+.env
+
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
